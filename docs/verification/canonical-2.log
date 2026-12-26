@@ -1,0 +1,41 @@
+lean9-run check acquired after 0.0s
+clock UTC 2026-12-26T17:34:21Z budget_s 19800
+memory.max 34359738368
+memory.swap.max 0
+cpu.max 600000 100000
+memory worker stack KiB default
+available disk bytes 53410717696 shared reserve 42949672960
+bwrap bubblewrap 0.12.0
+Lean Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+protected module PalomarCanonicalf32127084191e71fe56c4801.Challenge
+targets ['Quot', 'Quot.mk', 'Quot.lift', 'Quot.ind', 'Moat.canonical_mk', 'Moat.mk', 'Moat.canonical_limit', 'Moat.contour_constants', 'Moat.energy_expansion', 'Moat.additive', 'Moat.af14', 'Moat.af3', 'propext', 'Classical.choice', 'Quot.sound', 'Nat.add', 'Nat.sub', 'Nat.mul', 'Nat.pow', 'Nat.gcd', 'Nat.div', 'Nat.mod', 'Nat.beq', 'Nat.ble', 'Nat.land', 'Nat.lor', 'Nat.xor', 'Nat.shiftLeft', 'Nat.shiftRight', 'String.ofList', 'Char.ofNat', 'List', 'eagerReduce', 'Nat', 'String', 'String.mk', 'Char', 'optParam', 'autoParam', 'semiOutParam', 'outParam']
+permitted axioms ['propext', 'Classical.choice', 'Quot.sound']
+no unspecified definitions True
+Challenge SHA256 16e28986befe2d4e67ea91aaf22af5c806bb3a5c3aaa1c12faaad879b67590f0
+statement-build RLIMIT_STACK_bytes (8388608, -1) worker_KiB default
+./Challenge.lean:545:8: warning: declaration uses `sorry`
+./Challenge.lean:548:8: warning: declaration uses `sorry`
+./Challenge.lean:551:8: warning: declaration uses `sorry`
+./Challenge.lean:557:8: warning: declaration uses `sorry`
+./Challenge.lean:563:8: warning: declaration uses `sorry`
+./Challenge.lean:570:8: warning: declaration uses `sorry`
+./Challenge.lean:573:8: warning: declaration uses `sorry`
+./Challenge.lean:576:8: warning: declaration uses `sorry`
+statement-build elapsed_s=1.63 user_s=1.82 sys_s=0.32 maxrss_KiB=2003676
+statement-build exit 0 wall_s 1.644 scope_peak_bytes 366161920
+statement-build sampled KiB (Threads is a count) {'lean': {'VmHWM': 1987844, 'VmRSS': 1987844, 'VmStk': 132, 'Threads': 21}}
+statement-dependencies RLIMIT_STACK_bytes (8388608, -1) worker_KiB default
+statement-dependencies elapsed_s=0.02 user_s=0.01 sys_s=0.00 maxrss_KiB=89060
+statement-dependencies exit 0 wall_s 0.034 scope_peak_bytes 366161920
+statement-dependencies sampled KiB (Threads is a count) {}
+official source audit {'source_count': 18, 'dependencies': [{'repository': 'leanprover-community/mathlib4', 'provenance': 'allowlisted'}], 'untrusted_sources': [], 'trust_level': 'high'}
+published for local comparison Challenge.olean 6800be365cf67f23b856a0bcf5d9cecef56c32699185392c5ea10af7651dd7b8
+published for local comparison Challenge.olean.private d5148eec9730d1bec647d83ee024390da4f02b55c3ba2bbdb721ac38b4ad5e25
+published for local comparison Challenge.olean.server aa2419412b80a90f946bca1e214421d723f3820b77f3b47d324bb833dd4e3e53
+published for local comparison Challenge.ir e1b159451691b1cd4eb8c4f93346a5be6f1f481fbcd54393a34eede40f81d2d3
+statement-export RLIMIT_STACK_bytes (8388608, -1) worker_KiB default
+statement-export elapsed_s=6.55 user_s=6.03 sys_s=0.51 maxrss_KiB=3698844
+statement-export exit 0 wall_s 6.558 scope_peak_bytes 857751552
+statement-export sampled KiB (Threads is a count) {'leanexport': {'VmHWM': 3699528, 'VmRSS': 3699528, 'VmStk': 132, 'Threads': 4}}
+Challenge export 176606903 bytes da35344b39e47b889cacf9a3395ee452aa3de09feb151937ac4fda8aa41b9004
+isolated statement export passed

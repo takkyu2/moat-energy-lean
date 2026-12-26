@@ -1,0 +1,43 @@
+lean9-run check acquired after 0.0s
+clock UTC 2026-12-26T17:40:57Z budget_s 19800
+memory.max 34359738368
+memory.swap.max 0
+cpu.max 600000 100000
+memory worker stack KiB default
+available disk bytes 48520757248 shared reserve 42949672960
+bwrap bubblewrap 0.12.0
+Lean Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Python 3.11.18 (main, Oct 26 2026, 02:48:34) [GCC 13.3.0] PyYAML 6.0.3
+Ruby ruby 3.3.12 (2026-07-16 revision 0581089df9) [x86_64-linux]
+Licensee 10.0.0
+PalomarSubmission verify_submission.py c83955b3587a4e4260bb65cf0efcaddece64202c37416254cbe3efa61f366b2c
+official static checks {'schema_version': 1, 'module_required': True, 'maximum_lines': 10000, 'files_checked': 2250} issues 0
+inventory SHA256 014c04e5bf9cdb144b6afad2d306621ce482023f01fa444da65de3b2c7a1bf2e files 2259
+source bytes 8186349 cap 524288000
+metadata v0.4 The dilute canonical ground energy of two-dimensional lattice bosons with a curve of band minima
+classification {'arxiv': ['math-ph', 'cond-mat.stat-mech'], 'msc2020': ['82B10', '82B20']} review self-assessed
+provenance ['formalizes', 'formalizes', 'formalizes', 'formalizes']
+Licensee detected Apache-2.0 metadata license Apache-2.0
+supported toolchain leanprover/lean4:v4.36.0 v4.36.0
+pinned dependency mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+pinned dependency plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+pinned dependency LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+pinned dependency importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+pinned dependency proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+pinned dependency aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+pinned dependency Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+pinned dependency batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+pinned dependency Cli 50810f72af7618bee62fe9800dc26e806c188703
+Mathlib/Lean alignment [{'revision': 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842', 'toolchain': 'leanprover/lean4:v4.36.0'}]
+Lean files 2250 total lines 198997
+longest Lean file (578, 'Challenge.lean')
+largest Lean file (23914, 'Challenge.lean')
+Challenge 16e28986befe2d4e67ea91aaf22af5c806bb3a5c3aaa1c12faaad879b67590f0 lines 578 bytes 23914 size warning True
+checked statement slots ['Moat.canonical_mk', 'Moat.mk', 'Moat.canonical_limit', 'Moat.contour_constants', 'Moat.energy_expansion', 'Moat.additive', 'Moat.af14', 'Moat.af3']
+solution and definitions: zero prohibited tokens
+Lean --deps-json module headers 2250 direct Challenge imports 17
+Challenge imports ('Mathlib.Algebra.BigOperators.Finsupp.Basic', 'Mathlib.Analysis.Calculus.Deriv.Pow', 'Mathlib.Analysis.InnerProductSpace.Basic', 'Mathlib.Analysis.Normed.Module.FiniteDimension', 'Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar', 'Mathlib.Analysis.SpecialFunctions.ImproperIntegrals', 'Mathlib.Analysis.SpecialFunctions.Integrals.Basic', 'Mathlib.Analysis.SpecialFunctions.Pow.Real', 'Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic', 'Mathlib.Analysis.SpecialFunctions.Trigonometric.InverseDeriv', 'Mathlib.Data.ZMod.Basic', 'Mathlib.LinearAlgebra.Finsupp.LinearCombination', 'Mathlib.MeasureTheory.Integral.Prod', 'Mathlib.Tactic.FieldSimp', 'Mathlib.Tactic.Linarith', 'Mathlib.Tactic.LinearCombination', 'Mathlib.Tactic.Positivity')
+Solution project closure 2249 excludes Challenge
+archive bytes 1801814 SHA256 91524e15ac44db419c51d4d8f1766f1b97e0371a50aae4287c1fdac6b1841e9d
+all static checks and archive round trip passed
+Identical inventory and deterministic archive with both Ruby runtimes

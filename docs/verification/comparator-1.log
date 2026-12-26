@@ -1,0 +1,25 @@
+lean9-run profile acquired after 0.0s
+clock UTC 2026-12-26T17:49:13Z budget_s 19800
+memory.max 34359738368
+memory.swap.max 0
+cpu.max 1600000 100000
+memory worker stack KiB default
+available disk bytes 43664257024 shared reserve 42949672960
+bwrap bubblewrap 0.12.0
+Lean Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+protected config 4c68ea58e5c5188e1f9b45f4d99a7f1eff77a7d308e2255bb281c7cd1cdab0a3
+Challenge export 176606903 bytes da35344b39e47b889cacf9a3395ee452aa3de09feb151937ac4fda8aa41b9004
+Solution export 729499020 bytes 4d4c483a325dc76613955fb3131dba777655d71b020eef7da9cf7c32fc86dd76
+targets ['Moat.canonical_mk', 'Moat.mk', 'Moat.canonical_limit', 'Moat.contour_constants', 'Moat.energy_expansion', 'Moat.additive', 'Moat.af14', 'Moat.af3']
+permitted axioms ['propext', 'Classical.choice', 'Quot.sound']
+comparator input SHA256 {'protected.json': '4c68ea58e5c5188e1f9b45f4d99a7f1eff77a7d308e2255bb281c7cd1cdab0a3', 'challenge.export': 'da35344b39e47b889cacf9a3395ee452aa3de09feb151937ac4fda8aa41b9004', 'solution.export': '4d4c483a325dc76613955fb3131dba777655d71b020eef7da9cf7c32fc86dd76'}
+comparator RLIMIT_STACK_bytes (8388608, -1) worker_KiB default
+comparator exit 0 wall_s 137.464 scope_peak_bytes 2459799552
+comparator sampled KiB (Threads a count, times in s) {'lake': {'first_s': 0.5, 'last_s': 137.16, 'VmHWM': 1503316, 'VmRSS': 1415716, 'VmStk': 132, 'Threads': 4}, 'leanchecker': {'first_s': 23.02, 'last_s': 137.16, 'VmHWM': 1374988, 'VmRSS': 1374988, 'VmStk': 132, 'Threads': 4}}
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+comparator elapsed_s=137.45 user_s=22.35 sys_s=0.21 maxrss_KiB=1503316
+
+comparator passed

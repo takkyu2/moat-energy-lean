@@ -1,0 +1,14 @@
+lean9-run check acquired after 0.0s
+external driver SHA256 e212367ba6a1ae991838488538f737fc43b962d9b3e5108c80b88d05b7a61aa2
+extended driver SHA256 a2a460c4c058c43046044e9fb7825bfdb07cfbc45d73e332a3ae5d073294dcc7
+verified Moat.canonical_limit propext, Classical.choice, Quot.sound
+verified Moat.contour_constants propext, Classical.choice, Quot.sound
+verified Moat.additive propext, Classical.choice, Quot.sound
+verified Moat.af14 propext, Classical.choice, Quot.sound
+verified Moat.energy_expansion propext, Classical.choice, Quot.sound
+verified Moat.mk propext, Classical.choice, Quot.sound
+verified Moat.af3 propext, Classical.choice, Quot.sound
+verified Moat.canonical_mk propext, Classical.choice, Quot.sound
+axiom checks 7672 including 3 without axioms. SHA256 0465c7b3832037b714cae94526dd10a4bb5d2b5c2bb5fb5a239687bc6668498b
+declaration names ending with a prime 12
+verify passed

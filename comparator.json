@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Moat.canonical_mk",
+    "Moat.mk",
+    "Moat.canonical_limit",
+    "Moat.contour_constants",
+    "Moat.energy_expansion",
+    "Moat.additive",
+    "Moat.af14",
+    "Moat.af3"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

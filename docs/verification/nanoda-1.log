@@ -1,0 +1,20 @@
+lean9-run profile acquired after 0.0s
+clock UTC 2026-12-26T17:51:40Z budget_s 19800
+memory.max 34359738368
+memory.swap.max 0
+cpu.max 1600000 100000
+memory worker stack KiB default
+available disk bytes 43451437056 shared reserve 42949672960
+bwrap bubblewrap 0.12.0
+Lean Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+protected config 4c68ea58e5c5188e1f9b45f4d99a7f1eff77a7d308e2255bb281c7cd1cdab0a3
+Challenge export 176606903 bytes da35344b39e47b889cacf9a3395ee452aa3de09feb151937ac4fda8aa41b9004
+Solution export 729499020 bytes 4d4c483a325dc76613955fb3131dba777655d71b020eef7da9cf7c32fc86dd76
+targets ['Moat.canonical_mk', 'Moat.mk', 'Moat.canonical_limit', 'Moat.contour_constants', 'Moat.energy_expansion', 'Moat.additive', 'Moat.af14', 'Moat.af3']
+permitted axioms ['propext', 'Classical.choice', 'Quot.sound']
+NanoDa SHA256 8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8 local RLIMIT_AS bytes 20615843020 advisory only
+nanoda RLIMIT_STACK_bytes (8388608, -1) worker_KiB default
+nanoda exit 0 wall_s 24.965 scope_peak_bytes 888131584
+nanoda sampled KiB (Threads a count, times in s) {'nanoda_bin': {'first_s': 0.5, 'last_s': 24.52, 'VmHWM': 832188, 'VmRSS': 812568, 'VmStk': 132, 'Threads': 5}}
+{'name': 'nanoda', 'status': 'accepted', 'reason': 'complete', 'exit_code': 0, 'detail': 'nanoda elapsed_s=24.95 user_s=75.91 sys_s=0.36 maxrss_KiB=832188'}
+nanoda passed

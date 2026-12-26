@@ -1,0 +1,311 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Exact Dilute Ground-State Energy and Contact Law for Square-Lattice Moat-Band Bosons",
+    "description": "We consider interacting bosons on the periodic two-dimensional square lattice Λ_L = (ℤ/Lℤ)² (L ≥ 1, lattice spacing 1, volume V = L²) with one orbital per site, single-particle moat-band dispersion ε_γ(q) = γ g(q)² where γ > 0 and g(q) = cos q₁ + cos q₂ − 1 (realized in position space by the five-point kinetic stencil (ga)_x = (1/2)(a_{x+e₁} + a_{x−e₁} + a_{x+e₂} + a_{x−e₂}) − a_x), and pure on-site repulsion (γ u / 2) ∑_x n_x (n_x − 1) for a fixed dimensionless coupling u = U₀/γ > 0 on the untruncated canonical N-particle Fock space (no upper cutoff on local site occupations), or the hard-core constraint n_x ≤ 1 (N ≤ L², interaction potential zero, convention 1/∞ = 0). On every feasible finite box, we prove attainment of the canonical ground-state energy, the Fourier particle-number identity ∑_k ‖a_k ψ‖² = N, and the exact momentum-space energy formula (Moat.canonical_mk). For every fixed density n ∈ (0, 1) and every fixed u ∈ (0, ∞], we prove existence and uniqueness of the canonical thermodynamic ground-state energy per site e_u(n) along all sequences L → ∞ with N/L² → n (Moat.canonical_limit, Moat.canonical_mk). Taking the subsequent dilute limit n ↓ 0 with ℓ = log(1/n) and T = ℓ + log ℓ, we prove the exact three-term asymptotic expansion e_u(n) = γ n^(5/2) / (𝓘 √(T + B_u^* + r_u(n))) with r_u(n) → 0 and denominator strictly positive on a γ-independent small-density neighborhood for each fixed u (Moat.energy_expansion, Moat.mk), together with the equivalent additive limit (e_u(n)/γ − E₀(n)/𝓘)/E₁(n) → −𝓑/𝓘² − C_D/(2u) where E₀(n) = n^(5/2)/√T and E₁(n) = E₀(n)/T (Moat.additive). Here B_u^* = 2𝓑/𝓘 + 𝓘 C_D / u, where 𝓘 = π ∫ c(q)^(−1/2) dω > 0 and C_D = (π / (2 𝓘²)) ∫ c(q)^(1/2) dω > 0 are strictly positive contour integrals along the eight open arcs of the zero set g(q) = 0 with coarea measure dω = ds / ((2π)² |∇g(q)|), crossing Jacobian J(q) = |sin q₂| relative to Q = (π/2, 0), and c(q) = 4π J(q) (Moat.contour_constants), and 𝓑 = 𝓑₁ + 𝓑₂ is determined by unconditionally convergent renormalized two-body scattering and pointwise-subtracted displacement-response integrals (Spec.LZ1, Spec.LZ2, Spec.LZ3 inside Moat.mk). For any two fixed couplings u, v ∈ (0, ∞], the normalized energy difference (e_v(n) − e_u(n)) / (γ n^(5/2)/ℓ^(3/2)) converges to (C_D / 2)(1/u − 1/v) (Moat.af14). Finally, for every fixed finite u > 0 and every family of finite-volume canonical ground states (allowing arbitrary selection across degenerate ground spaces and without assuming differentiability of e_u(n) in u or a separate fixed-density thermodynamic limit for pairs), the per-site ordered-pair density L^(−2) ∑_x ‖a_x² ψ‖² divided by n^(5/2)/ℓ^(3/2) converges to C_D / u² in the sequential thermodynamic-then-dilute limit (Moat.af3). All 8 comparison targets in comparator.json are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms (propext, Classical.choice, Quot.sound) and have been verified on Linux by Lean's default kernel, Lake Comparator, con-ron (--verified, 66,414 declarations), advisory NanoDa, and a full 7,483-module con-ron modular check.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.quant-gas",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20",
+      "81V70"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Exact Dilute Ground-State Energy and Contact Law for Square-Lattice Moat-Band Bosons",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained Lean 4.36.0 formalization of the finite-volume variational principle, canonical thermodynamic limit, integral convergence of the moat contour and scattering-response constants, exact three-term dilute ground-state energy expansion for untruncated finite repulsion and hard-core bosons, coupling contrasts, and universal finite-volume on-site pair-density asymptotics on the two-dimensional square lattice. See docs/Proof.md for the mathematical roadmap."
+    },
+    {
+      "title": "Universal phase structure of dilute Bose gases with Rashba spin-orbit coupling",
+      "authors": [
+        "Sarang Gopalakrishnan",
+        "Austen Lamacraft",
+        "Paul M. Goldbart"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevA.84.061604",
+      "location": "Physical Review A 84, 061604(R) (2011)",
+      "note": "Physical background on dilute two-dimensional bosons with a ring of degenerate kinetic minima. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Composite fermion state of spin-orbit-coupled bosons",
+      "authors": [
+        "Tigran A. Sedrakyan",
+        "Alex Kamenev",
+        "Leonid I. Glazman"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevA.86.063639",
+      "location": "Physical Review A 86, 063639 (2012)",
+      "note": "Physical background on strongly correlated moat-band Bose gases. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Absence of Bose condensation on lattices with moat bands",
+      "authors": [
+        "Tigran A. Sedrakyan",
+        "Leonid I. Glazman",
+        "Alex Kamenev"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.89.201112",
+      "location": "Physical Review B 89, 201112(R) (2014)",
+      "note": "Physical background on lattice moat-band bosons. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Statistical Transmutation in Floquet Driven Optical Lattices",
+      "authors": [
+        "Tigran A. Sedrakyan",
+        "Victor M. Galitski",
+        "Alex Kamenev"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.115.195301",
+      "location": "Physical Review Letters 115, 195301 (2015)",
+      "note": "Physical background on Floquet-engineered moat bands in optical lattices. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Two-Dimensional System of Hard-Core Bosons",
+      "authors": [
+        "M. Schick"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevA.3.1067",
+      "location": "Physical Review A 3, 1067–1073 (1971)",
+      "note": "Classical reference for the ordinary two-dimensional dilute Bose gas equation of state 4π n² / log(1/(n a²)). No theorem from this paper is assumed."
+    },
+    {
+      "title": "The Ground State Energy of a Dilute Two-Dimensional Bose Gas",
+      "authors": [
+        "Elliott H. Lieb",
+        "Jakob Yngvason"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1023/A:1010337215241",
+      "location": "Journal of Statistical Physics 103, 509–526 (2001)",
+      "note": "Rigorous leading-order asymptotics for the ordinary two-dimensional dilute Bose gas. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Ground State Energy of the Two-Dimensional Weakly Interacting Bose Gas: First Correction Beyond Bogoliubov Theory",
+      "authors": [
+        "Christophe Mora",
+        "Yvan Castin"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.102.180404",
+      "location": "Physical Review Letters 102, 180404 (2009)",
+      "note": "Physical background on logarithmic and constant-shift corrections in two-dimensional dilute Bose gases. No theorem from this paper is assumed."
+    },
+    {
+      "title": "The Ground State Energy of a Two-Dimensional Bose Gas",
+      "authors": [
+        "Søren Fournais",
+        "Théotime Girardot",
+        "Lukas Junge",
+        "Léo Morin",
+        "Marco Olivieri"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s00220-023-04907-2",
+      "location": "Communications in Mathematical Physics 405, 59 (2024)",
+      "note": "Rigorous second-order expansion for the ordinary two-dimensional dilute Bose gas including hard cores. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Energetics of a strongly correlated Fermi gas",
+      "authors": [
+        "Shina Tan"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/j.aop.2008.03.004",
+      "location": "Annals of Physics 323, 2952–2970 (2008)",
+      "note": "Background on universal contact relations connecting short-range pair density to derivatives of the ground-state energy. No theorem from this paper is assumed."
+    },
+    {
+      "title": "General relations for quantum gases in two and three dimensions. II. Bosons and mixtures",
+      "authors": [
+        "Félix Werner",
+        "Yvan Castin"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevA.86.053633",
+      "location": "Physical Review A 86, 053633 (2012)",
+      "note": "Background on bosonic contact relations in two and three dimensions. No theorem from this paper is assumed."
+    }
+  ],
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0 on Linux. Autonomous agents developed the Lean definitions, formal proofs, independent Challenge specification, documentation, and verification scripts, checked by Lean's default kernel, Lake Comparator, con-ron (v4.37.0-rc2), advisory NanoDa, and Verso.",
+        "prompting_notes": "The author set the physical model, formalization targets, limit order, and verification criteria (zero sorryAx in proofs, Lean's three standard axioms only, and independent dual-kernel comparison via Lean's default kernel and con-ron)."
+      }
+    ]
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Definitions, theorem statements, and verification logs were audited against the source tree and PalomarSubmission static checks. Automated kernel checks are distinct from independent human peer review."
+  },
+  "status": {
+    "scope": "All 8 comparison targets listed in comparator.json (proved across Solution.lean, Spec.lean, and 2,247 modules under Moat/, totaling 2,249 reachable Solution modules with 0 unused Lean modules) are proved from first principles with no proof module importing Challenge.lean. The independent specification Challenge.lean (578 lines, 23,914 bytes) imports only 17 Mathlib modules, fully defines all supporting objects without sorry, and places one intentional sorry placeholder at each of the 8 comparison targets.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Moat.canonical_mk",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Moat.mk",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Moat.canonical_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Moat.contour_constants",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Moat.energy_expansion",
+        "file": "Moat/EnergyExpansion.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Moat.additive",
+        "file": "Moat/SharpAdditive.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Moat.af14",
+        "file": "Moat/SharpAdditive.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Moat.af3",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "The canonical thermodynamic limit is proved for densities 0 < n < 1, which covers both hard-core and finite-repulsion sectors and is sufficient for the dilute limit n ↓ 0. In finite boxes, hard-core feasibility requires N ≤ L²; the dummy value box u 0 N = 0 at L = 0 is a totalization convention never sampled on the tail of any thermodynamic sequence L → ∞. For hard-core repulsion, Repulsion.strength .hard = 0 and Repulsion.inverse .hard = 0⁻¹ = 0 represent 1/∞ = 0 cleanly in Lean. In Moat.canonical_limit, the linear scaling identity γ * box → γ * reduced holds for every real γ, whereas positivity of the energy and the dilute expansion in Moat.mk and Moat.energy_expansion restrict to physical band scales γ > 0. In Moat.af3, the contact limit uses the iterated thermodynamic-then-dilute filter Contact.dilute (taking L → ∞, N/L² → n first at each fixed n > 0 and then n ↓ 0) for arbitrary choices of finite-volume ground states, without assuming ground-state uniqueness, differentiability of e_u(n) in u, or a separate fixed-density thermodynamic limit of the pair observable. No uniformity across u ↓ 0 is claimed."
+  },
+  "alignment": {
+    "targets": [
+      "Moat.canonical_mk",
+      "Moat.mk",
+      "Moat.canonical_limit",
+      "Moat.contour_constants",
+      "Moat.energy_expansion",
+      "Moat.additive",
+      "Moat.af14",
+      "Moat.af3"
+    ],
+    "limitations": "These theorems determine the canonical thermodynamic ground-state energy expansion through third order and the universal site-averaged ordered-pair density in the sequential thermodynamic-then-dilute limit. They do not establish or exclude Bose–Einstein condensation, fragmented condensation, composite-fermion or chiral spin-liquid order, or a Bose-metal phase, nor do they cover thermodynamic pressure, chemical potential, supporting-slope asymptotics in density, or joint weak-coupling scaling as u ↓ 0."
+  }
+}

@@ -1,0 +1,102 @@
+lean9-run check acquired after 0.0s
+clock UTC 2026-12-26T18:00:38Z budget_s 19800
+memory.max 34359738368
+memory.swap.max 0
+cpu.max 600000 100000
+memory worker stack KiB default
+available disk bytes 132221718528 shared reserve 42949672960
+bwrap bubblewrap 0.12.0
+Lean Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+input status 2253 matching build and configuration files
+final Challenge 16e28986befe2d4e67ea91aaf22af5c806bb3a5c3aaa1c12faaad879b67590f0
+unmodified comparator.json 38d8cfe53dd9a7bc0158bbcf7cf6f1bee7db36db614b78cd1354327b476ce4e9
+lake build Solution
+build-solution RLIMIT_STACK_bytes (8388608, -1) worker_KiB default
+build-solution exit 0 wall_s 2.226 scope_peak_bytes 281423872
+build-solution sampled KiB (Threads a count, times in s) {'lake': {'first_s': 0.5, 'last_s': 2.0, 'VmHWM': 970440, 'VmRSS': 970440, 'VmStk': 132, 'Threads': 14}}
+s) unused in theorem `Moat.Offset.eventual_tame`:
+  [l.IsCountablyGenerated]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [l.IsCountablyGenerated] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9833/10565] Replayed Moat.LoomShell
+warning: Moat/LoomShell.lean:41:35: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9837/10565] Replayed Moat.LoomRadius
+warning: Moat/LoomRadius.lean:27:0: automatically included section variable(s) unused in theorem `Moat.Loom.radius_min`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Moat/LoomRadius.lean:33:0: automatically included section variable(s) unused in theorem `Moat.Loom.radius_scaled`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9897/10565] Replayed Moat.BristleWeighted
+warning: Moat/BristleWeighted.lean:40:0: automatically included section variable(s) unused in theorem `Moat.Bristle.index_pos`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Build completed successfully (11540 jobs).
+build-solution elapsed_s=2.21 user_s=2.70 sys_s=0.66 maxrss_KiB=971940
+
+lake build Challenge
+build-challenge RLIMIT_STACK_bytes (8388608, -1) worker_KiB default
+build-challenge exit 0 wall_s 3.185 scope_peak_bytes 557547520
+build-challenge sampled KiB (Threads a count, times in s) {'lake': {'first_s': 0.5, 'last_s': 3.0, 'VmHWM': 933328, 'VmRSS': 933328, 'VmStk': 132, 'Threads': 18}, 'lean': {'first_s': 1.5, 'last_s': 3.0, 'VmHWM': 1640892, 'VmRSS': 1640892, 'VmStk': 132, 'Threads': 6}}
+⚠ [6894/6896] Built Challenge (2.0s)
+warning: Challenge.lean:545:8: declaration uses `sorry`
+warning: Challenge.lean:548:8: declaration uses `sorry`
+warning: Challenge.lean:551:8: declaration uses `sorry`
+warning: Challenge.lean:557:8: declaration uses `sorry`
+warning: Challenge.lean:563:8: declaration uses `sorry`
+warning: Challenge.lean:570:8: declaration uses `sorry`
+warning: Challenge.lean:573:8: declaration uses `sorry`
+warning: Challenge.lean:576:8: declaration uses `sorry`
+Build completed successfully (6896 jobs).
+build-challenge elapsed_s=3.17 user_s=3.13 sys_s=0.75 maxrss_KiB=1640660
+
+lake comparator --config comparator.json
+ordinary-comparator RLIMIT_STACK_bytes (8388608, -1) worker_KiB default
+ordinary-comparator exit 0 wall_s 181.746 scope_peak_bytes 3404861440
+ordinary-comparator sampled KiB (Threads a count, times in s) {'lake': {'first_s': 0.5, 'last_s': 181.68, 'VmHWM': 1503832, 'VmRSS': 1503832, 'VmStk': 132, 'Threads': 27}, 'leanexport': {'first_s': 2.0, 'last_s': 40.04, 'VmHWM': 5945100, 'VmRSS': 5945100, 'VmStk': 132, 'Threads': 4}, 'leanchecker': {'first_s': 63.06, 'last_s': 181.68, 'VmHWM': 1375092, 'VmRSS': 1375092, 'VmStk': 132, 'Threads': 4}}
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9837/11300] Replayed Moat.LoomRadius
+warning: Moat/LoomRadius.lean:27:0: automatically included section variable(s) unused in theorem `Moat.Loom.radius_min`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Moat/LoomRadius.lean:33:0: automatically included section variable(s) unused in theorem `Moat.Loom.radius_scaled`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9897/11300] Replayed Moat.BristleWeighted
+warning: Moat/BristleWeighted.lean:40:0: automatically included section variable(s) unused in theorem `Moat.Bristle.index_pos`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Build completed successfully (11540 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Moat.canonical_mk, Moat.mk, Moat.canonical_limit, Moat.contour_constants, Moat.energy_expansion, Moat.additive, Moat.af14, Moat.af3, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+ordinary-comparator elapsed_s=181.74 user_s=22.72 sys_s=0.58 maxrss_KiB=1503204
+
+ordinary local CLI passed

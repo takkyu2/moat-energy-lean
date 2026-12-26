@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it using these metadata."
+title: "Exact Dilute Ground-State Energy and Contact Law for Square-Lattice Moat-Band Bosons (Lean 4 Formalization)"
+type: software
+authors:
+  - family-names: Misaki
+    given-names: Kou
+    affiliation: "Sakana AI"
+    orcid: "https://orcid.org/0009-0002-7439-7066"
+repository-code: "https://github.com/takkyu2/moat-energy-lean"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - moat band
+  - dilute Bose gas
+  - square lattice
+  - hard-core bosons
+  - canonical thermodynamic limit
+  - on-site pair density
+  - Tan contact
+  - quantum statistical mechanics
